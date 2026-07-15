@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "سراب",
+    "slug": "sarab",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0F0F13"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.sarab.app"
+    },
+    "android": {
+      "package": "com.sarab.app",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0F0F13"
+      },
+      "permissions": ["android.permission.INTERNET", "android.permission.ACCESS_NETWORK_STATE"]
+    },
+    "plugins": [
+      "expo-av",
+      ["expo-font", {
+        "fonts": [
+          "./node_modules/@expo-google-fonts/tajawal/Tajawal_300Light.ttf",
+          "./node_modules/@expo-google-fonts/tajawal/Tajawal_400Regular.ttf",
+          "./node_modules/@expo-google-fonts/tajawal/Tajawal_500Medium.ttf",
+          "./node_modules/@expo-google-fonts/tajawal/Tajawal_700Bold.ttf",
+          "./node_modules/@expo-google-fonts/tajawal/Tajawal_800ExtraBold.ttf",
+          "./node_modules/@expo-google-fonts/tajawal/Tajawal_900Black.ttf"
+        ]
+      }]
+    ],
+    "extra": { "eas": { "projectId": "your-eas-project-id" } }
+  }
+}
